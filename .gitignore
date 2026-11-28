@@ -1,0 +1,13 @@
+# Archivos auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Archivos del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
